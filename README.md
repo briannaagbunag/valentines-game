@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Valentine’s Game 💘
 
-## Getting Started
+A playful **memory matching game** built with **Next.js 13**, featuring photos, responsive mobile-friendly design, pixel/candy fonts for a game-like vibe, and embedded **Spotify music**.
 
-First, run the development server:
+Flip the cards, match the memories, and enjoy a special Valentine’s experience!  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎮 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Interactive **memory card game** with flip animations  
+- Multiple-choice **question round** before the memory game  
+- Fully **responsive** and mobile-friendly  
+- Styled with **Tailwind CSS**  
+- **Pixel/candy fonts** for a retro/gamey feel  
+- Embedded **Spotify track** for a musical touch  
+- Tracks matched cards and triggers completion for the final message  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+| Category       | Technology / Tool | Purpose / Notes |
+|----------------|-----------------|----------------|
+| Framework      | Next.js 13       | React-based framework for SSR, routing, and optimized builds |
+| UI Library     | React            | Component-based UI with Hooks for state management |
+| Styling        | Tailwind CSS     | Utility-first CSS framework for responsive layouts, spacing, and colors |
+| Fonts          | Google Fonts     | Pixel / candy fonts (Press Start 2P, Pacifico) for retro/gamey vibes |
+| Animations     | Framer Motion   | Smooth page transitions and UI animations |
+| Images         | Next/Image       | Optimized image rendering and responsive scaling for memory cards |
+| Media Embed    | Spotify Embed    | Iframe integration for playing music in the final stage |
+| Language       | TypeScript       | Type safety and improved code reliability |
+| Custom CSS     | CSS animations & transforms | Card flip, shake, perspective, and responsive tweaks |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
